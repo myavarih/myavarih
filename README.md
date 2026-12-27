@@ -1,21 +1,53 @@
-# 💫 About Me:
-I'm a student of Computer engineering at IUST<br>currently working on a back-end project about a website for pet owners to seek services for their pets <br>the website back-end is built with go-lang 
+# Hi, I'm Mohammad Yavari
 
+**AI/ML & Backend Systems Engineer** · Computer Engineering @ Iran University of Science and Technology (IUST) · Tehran, Iran
 
-# 💻 Tech Stack:
-![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![RabbitMQ](https://img.shields.io/badge/rabbitmq-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Trello](https://img.shields.io/badge/Trello-%23026AA7.svg?style=for-the-badge&logo=Trello&logoColor=white) ![SonarQube](https://img.shields.io/badge/SonarQube-black?style=for-the-badge&logo=sonarqube&logoColor=4E9BCD)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=myavarih&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=myavarih&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=myavarih&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+I build resilient Go microservices with full observability, parameter-efficient deep learning models, cross-platform native apps, and indie games in Godot.
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=myavarih&theme=radical&no-frame=false&no-bg=true&margin-w=4)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=myavarih&limit=5&theme=dark&combine_all_yearly_contributions=true)
+- **Email:** [myavarih@gmail.com](mailto:myavarih@gmail.com)
+- **LinkedIn:** [linkedin.com/in/myavarih](https://linkedin.com/in/myavarih)
+- **GitHub:** [github.com/myavarih](https://github.com/myavarih)
+- **Portfolio:** [myavarih.github.io](https://myavarih.github.io)
+- **Resume / CV (PDF):** [myavarih.github.io/resume.pdf](https://myavarih.github.io/resume.pdf)
 
 ---
-[![](https://visitcount.itsvg.in/api?id=myavarih&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## Featured Work
+
+| Project | Focus | Stack | Highlights |
+| :--- | :--- | :--- | :--- |
+| [**SmartFinance**](https://github.com/EyeCatchinglyStrong/SmartFinance) | Local-First Fintech & AI | Go 1.26, Python 3.12, Flutter/Dart, gRPC, SQLCipher, `pgvector` | Privacy-first personal finance platform with on-device encrypted SMS parsing & PII scrubbing, `int64` Rials arithmetic, 5-tier hybrid AI categorization (L0–L4), and read-only multi-chain crypto tracking. |
+| [**SRE-Hands-On**](https://github.com/myavarih/SRE-Hands-On) | Cloud-Native & SRE | Go 1.24, Kubernetes v1.36, ArgoCD, CloudNativePG, gRPC, OTel | 5-service Clean Architecture Go e-commerce platform with GitOps deployment, synchronous HA PostgreSQL 17 (`RPO=0`), and unified OpenTelemetry, Prometheus, Grafana & Elasticsearch telemetry. |
+| [**CLIP-LoRA**](https://github.com/myavarih/CLIP-LoRA) | Deep Learning Research | PyTorch 2.x, OpenAI CLIP (`ViT-B/16`), LoRA/PEFT, EigenCAM | Trained ~0.15% of parameters (`r=2`) across 4 fine-grained benchmarks; boosted 32-shot walnut grading from 22.26% to 62.82% while limiting ImageNet forgetting to −1.93%. |
+| **Agha Ansari** *(Private Monorepo)* | Distributed Systems | Go 1.25 (Gin, gRPC, Wire), Next.js 16, TypeScript, OTel | Multi-module Go microservices (`gateway`, `user_service`, `submission_service`) + Next.js web platform with 3-pillar observability (OpenTelemetry, Tempo, Prometheus, Grafana, Loki, Alertmanager) and load testing. |
+| [**RadioComp**](https://github.com/myavarih/RadioComp) | Cross-Platform Audio | Kotlin, Compose Multiplatform, Rust, UniFFI, Cloudflare Workers | Cross-platform music player for Android, Windows, and Linux pairing a Compose Multiplatform UI with a 9-crate Rust engine (`claxon` FLAC), offline-first Local Mode, LWW sync reliability, and native Android Rust CI. |
+| [**BlinkShot**](https://github.com/myavarih/BlinkShot) | Indie Game *(In Dev)* | Godot 4.8, GDScript, 2D Pixel Art | Fast-paced 2D pixel-art action-platformer in active development in Godot 4.8 — responsive movement, grappling, sword & pulse combat, pixel-perfect camera invariants, and headless automated playtests. |
+
+---
+
+## More Research & Engineering
+
+- [**ASVspoof**](https://github.com/myavarih/ASVspoof) — Benchmarked 13 feature × architecture combinations on ASVspoof 2019 LA; `LFCC + LCNN` achieved **0.50% Dev EER** and **16.39% Eval EER** (`0.0311` Eval min-tDCF).
+- [**NNGraphDSL**](https://github.com/myavarih/NNGraphDSL) — ANTLR4 compiler in Python parsing a custom `.nng` neural-architecture DSL (with residual and parallel branches) into runnable PyTorch 2.x code.
+- [**PetYar-Backend**](https://github.com/myavarih/PetYar-Backend) — Clean Architecture Go 1.24 backend (Gin, Wire DI, GORM, WebSockets, PostgreSQL, Redis, RabbitMQ, S3, Prometheus/Grafana/Loki) built in a 6-member team.
+- [**CVSodukoSolution**](https://github.com/myavarih/CVSodukoSolution) — 4-phase OpenCV + 2-stage PyTorch CNN + MRV backtracking solver for printed English and Farsi Sudokus, with Streamlit UI and ONNX/TorchScript export.
+
+---
+
+## Technical Stack
+
+- **Languages:** Go, Python, SQL, C/C++, Rust, Kotlin, TypeScript, Dart, GDScript, Bash
+- **AI/ML & Vision:** PyTorch, TensorFlow, CLIP, LoRA/PEFT, OpenCV, ONNX Runtime, NumPy, Pandas, scikit-learn, librosa, SciPy, Streamlit
+- **Backend & Data:** Gin, gRPC, Protobuf, Wire DI, GORM, FastAPI, WebSockets, PostgreSQL (`pgvector`), Redis, RabbitMQ, S3 storage
+- **Cloud, DevOps & SRE:** Docker, Kubernetes, ArgoCD (GitOps), Linux, OpenTelemetry, Prometheus, Grafana, Loki, Tempo, Alertmanager, Elasticsearch
+- **Apps, Games & Low-Level:** Next.js, React, Flutter (`drift` + `SQLCipher`), Compose Multiplatform, Godot 4.8, ANTLR4, ESP32 (PlatformIO), xv6 (RISC-V), Gem5
+
+---
+
+## Education & Recognition
+
+- **B.Sc. in Computer Engineering** — Iran University of Science and Technology (IUST), 2023 – Present
+- **CESA Member** (IUST, 2024 – 2025) — Organized TechRoad 1 & 2 and ELMOCPC
+- **CESA Award** — Harekat International Festival (2025)
+- **Rank 320** — Konkour National University Entrance Exam (2023)
+- **Spoken Languages:** Persian (Native), English (C1), German (A1)
